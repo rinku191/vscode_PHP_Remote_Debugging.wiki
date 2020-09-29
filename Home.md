@@ -14,10 +14,10 @@
 
 4. [Configure PHP to use XDebug](https://xdebug.org/docs/install#configure-php) by adding zend_extension=path/to/xdebug in php.ini file.
 
-5. Enable remote debugging in your php.ini:
-   [XDebug]
-   xdebug.remote_enable = 1
-   xdebug.remote_autostart = 1
+5. Enable remote debugging in your php.ini:<br>
+   [XDebug]<br>
+   xdebug.remote_enable = 1<br>
+   xdebug.remote_autostart = 1<br>
 
 6. Restart your web server to reload the settings.
 
