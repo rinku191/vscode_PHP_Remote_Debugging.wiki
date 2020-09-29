@@ -19,7 +19,7 @@
    xdebug.remote_enable = 1
    xdebug.remote_autostart = 1
 
-6.Restart your web server to reload the settings.
+6. Restart your web server to reload the settings.
 
 7. Verify your installation by checking your phpinfo() output for an XDebug section
 
